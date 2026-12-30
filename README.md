@@ -27,7 +27,15 @@ Die Anwendung läuft anschließend auf `http://localhost:5173`.
 - Export als PNG, JPEG oder SVG über das Hamburger-Menü des Diagramms
 - Lokale Speicherung im Browser sowie helles und dunkles Design
 - Responsive Darstellung für Desktop und Smartphone
-- Sprachumschaltung zwischen Deutsch und Englisch; benutzerdefinierte Namen bleiben unverändert
+- English is the default language, with German optional; user-entered names remain unchanged
+
+## Screenshots
+
+The screenshots below use fictional demo data only.
+
+![Dashboard with a Sankey diagram, totals, and expense breakdown](docs/screenshots/dashboard.png)
+
+![Named drafts and JSON backup manager](docs/screenshots/drafts.png)
 
 ## Privacy
 
@@ -40,4 +48,4 @@ npm run build
 npm run preview
 ```
 
-patte ist ein lokaler Sankey-Rechner und bietet keine Finanzberatung.
+patte is a local Sankey calculator and does not provide financial advice.

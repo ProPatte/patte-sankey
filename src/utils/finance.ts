@@ -133,29 +133,29 @@ export function chartHeightFor(
 export function defaultData(): AppData {
   return {
     income: [
-      { id: "income-salary", name: "Gehalt", value: 1900 },
-      { id: "income-other", name: "Weitere Einkünfte", value: 400 },
+      { id: "income-salary", name: "Salary", value: 1900 },
+      { id: "income-other", name: "Other income", value: 400 },
     ],
     costs: [
       {
         id: "cost-housing",
-        name: "Wohnen",
+        name: "Housing",
         value: 950,
         children: [
-          { id: "cost-rent", name: "Miete", value: 850 },
-          { id: "cost-electricity", name: "Strom", value: 100 },
+          { id: "cost-rent", name: "Rent", value: 850 },
+          { id: "cost-electricity", name: "Utilities", value: 100 },
         ],
       },
       {
         id: "cost-daily",
-        name: "Täglicher Bedarf",
+        name: "Daily needs",
         value: 650,
         children: [
-          { id: "cost-food", name: "Lebensmittel", value: 400 },
-          { id: "cost-car", name: "Auto", value: 250 },
+          { id: "cost-food", name: "Groceries", value: 400 },
+          { id: "cost-car", name: "Car", value: 250 },
         ],
       },
-      { id: "cost-saving", name: "Sparen", value: 700, children: [] },
+      { id: "cost-saving", name: "Savings", value: 700, children: [] },
     ],
     mode: "euro",
     customHeight: false,

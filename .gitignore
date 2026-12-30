@@ -13,8 +13,8 @@ dist/
 coverage/
 
 # Local screenshots and data exports
-screenshots/
-exports/
+/screenshots/
+/exports/
 patte-*.json
 cashflow-*.json
 finanzfluss-*.json

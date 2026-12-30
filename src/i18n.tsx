@@ -183,7 +183,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     try {
       const stored = window.localStorage.getItem(LANGUAGE_KEY) ??
         LEGACY_LANGUAGE_KEYS.map((key) => window.localStorage.getItem(key)).find(Boolean);
-      return stored === "en" ? "en" : "de";
+      return stored === "de" ? "de" : "en";
     } catch {
       return "de";
     }
