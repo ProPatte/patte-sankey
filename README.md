@@ -1,32 +1,32 @@
 # patte
 
-Eine eigenständige React-Anwendung zur Erstellung interaktiver Sankey-Diagramme für monatliche Ein- und Ausgaben.
+A standalone React application for creating interactive Sankey diagrams of monthly income and expenses.
 
-## Start
+## Getting started
 
 ```bash
 npm install
 npm run dev
 ```
 
-Die Anwendung läuft anschließend auf `http://localhost:5173`.
+The app is then available at `http://localhost:5173`.
 
-## Funktionen
+## Features
 
-- Einnahmen und Ausgaben mit umbenennbaren Positionen und Beträgen; neue Punkte öffnen automatisch die Titelbearbeitung
-- Drag-and-drop-Sortierung an der gesamten Zeile oder am Griff (auch Touch/Pointer) sowie Sortierung per Pfeiltasten
-- Unterpositionen zwischen Ausgabenkategorien verschieben, inklusive automatischer Summenberechnung
-- Ausgaben mit automatischer Summenbildung über zwei Ebenen
-- Sankey-Diagramm mit Euro- und Prozentansicht sowie Budget-, Ausgaben- und Übrig-Summe im Diagramm
-- Auswahl aus 12 Preset-Farben für Einnahmen und Ausgabenkategorien mit direkter Aktualisierung der Live-Vorschau
-- Individuelle Diagrammhöhe und Live-Vorschau
-- Summen, Anteile und Saldo aus Einkommen und Ausgaben
-- Benannte lokale Entwürfe speichern, laden und löschen
-- JSON-Export und -Import für aktuelle Daten und alle Entwürfe
-- Permalink mit kopierbarer Fallback-Ansicht
-- Export als PNG, JPEG oder SVG über das Hamburger-Menü des Diagramms
-- Lokale Speicherung im Browser sowie helles und dunkles Design
-- Responsive Darstellung für Desktop und Smartphone
+- Income and expenses with renameable positions and amounts; new positions automatically open title editing
+- Drag-and-drop sorting by entire row or handle, including touch/pointer support and arrow-key sorting
+- Move subpositions between expense categories with automatic total recalculation
+- Two-level expense categories with automatic subtotals
+- Sankey diagram with euro and percent views, including budget, total expenses, and remaining balance in the chart
+- 12 preset colors with immediate live-preview updates
+- Custom chart height and live preview
+- Totals, percentages, and balance for income and expenses
+- Named local drafts for saving, loading, and deleting configurations
+- JSON export and import for current data and all drafts
+- Permalink sharing with a copy fallback
+- PNG, JPEG, and SVG export through the diagram's hamburger menu
+- Local browser storage with light and dark themes
+- Responsive layout for desktop and mobile
 - English is the default language, with German optional; user-entered names remain unchanged
 
 ## Screenshots
@@ -39,9 +39,9 @@ The screenshots below use fictional demo data only.
 
 ## Privacy
 
-Eingaben werden ausschließlich lokal im Browser gespeichert. Für die Veröffentlichung sind keine personenbezogenen Finanzdaten vorgesehen. Locale Exporte, Screenshots, `.env`-Dateien und Logs sind in `.gitignore` ausgeschlossen.
+Inputs are stored only locally in the browser. No personal financial data is intended for publication. Local exports, screenshots, `.env` files, and logs are excluded via `.gitignore`.
 
-## Production Build
+## Production build
 
 ```bash
 npm run build
