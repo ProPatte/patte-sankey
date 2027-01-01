@@ -183,6 +183,12 @@ export function AmountInput({
           const parsed = parseAmount(nextDraft);
           if (parsed !== null) onChange(Math.min(1_000_000_000, Math.max(0, parsed)));
         }}
+        onKeyDown={(event) => {
+          if (event.key === "Enter") {
+            event.preventDefault();
+            event.currentTarget.blur();
+          }
+        }}
         onBlur={() => {
           focusedRef.current = false;
           setDraft(formatNumber(value));
